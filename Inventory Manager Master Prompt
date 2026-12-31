@@ -1,0 +1,781 @@
+MASTER PROMPT: INVENTORY MANAGER
+Offline Inventory & Store Management System
+
+Act as a Senior Software Architect, Full-Stack Developer, Database Engineer, UI/UX Designer, Business Analyst, and QA Engineer.
+
+Your task is to design and develop a complete, professional, modern, secure, responsive, and fully functional Inventory Manager – Offline Inventory & Store Management System.
+
+The application must be suitable for small and medium-sized businesses, retail shops, wholesalers, supermarkets, warehouses, and distributors.
+
+The system must operate primarily offline, store all essential business information locally, and provide reliable inventory, sales, purchase, accounting, and reporting management.
+
+Do not create only a UI prototype. Build a functional application with working features, database integration, validation, calculations, CRUD operations, and business logic.
+
+1. PROJECT OBJECTIVES
+
+Develop an application that allows business owners and employees to:
+
+Manage products and product categories.
+Monitor inventory and stock quantities.
+Record sales and purchases.
+Manage customers and suppliers.
+Generate invoices and receipts.
+Track business expenses.
+Calculate revenue, costs, and profits.
+Manage payments and outstanding balances.
+Generate detailed business reports.
+Backup and restore business data.
+Operate without an internet connection.
+
+All major operations must work offline.
+
+2. TECHNOLOGY STACK
+
+Use the following recommended technologies:
+
+Frontend
+HTML5
+CSS3
+JavaScript
+Bootstrap 5 or Tailwind CSS
+Chart.js
+Lucide Icons
+Desktop Application
+Electron.js
+Backend
+Node.js
+Electron IPC architecture
+Database
+SQLite
+Better-SQLite3
+Additional Libraries
+jsPDF for PDF generation
+SheetJS for Excel export
+JsBarcode for barcode generation
+Electron printing API for receipt printing
+bcrypt for password hashing
+Zod for data validation
+
+Use a modular architecture with reusable components and services.
+
+3. COMPLETE APPLICATION MODULES
+
+Develop the following modules.
+
+Module 1: Dashboard
+
+Create a professional dashboard containing:
+
+Total Products
+Total Categories
+Total Stock Quantity
+Total Inventory Value
+Today's Sales
+Today's Purchases
+Total Revenue
+Total Expenses
+Gross Profit
+Net Profit
+Total Customers
+Total Suppliers
+Low Stock Products
+Out-of-Stock Products
+Recent Transactions
+Recent Sales
+Recent Purchases
+
+Add interactive charts:
+
+Daily Sales Chart
+Monthly Revenue Chart
+Purchase vs Sales Chart
+Profit Analysis Chart
+Top-Selling Products
+Inventory Category Distribution
+
+Dashboard information must update automatically based on database records.
+
+Module 2: Product Management
+
+Implement complete product CRUD operations.
+
+Features:
+
+Add Product
+Edit Product
+Delete Product
+View Product Details
+Search Product
+Filter Products
+Product Categories
+Product Brands
+Product SKU
+Barcode
+Product Image
+Purchase Price
+Selling Price
+Wholesale Price
+Current Stock
+Minimum Stock
+Maximum Stock
+Unit of Measurement
+Expiry Date
+Product Description
+Product Status
+
+Include product import and export using Excel and CSV.
+
+Module 3: Category Management
+
+Features:
+
+Create Categories
+Edit Categories
+Delete Categories
+Category Description
+Category Image
+Category-wise Product Listing
+Category-wise Stock Reports
+
+Prevent deleting categories that contain products unless those products are reassigned.
+
+Module 4: Inventory & Stock Management
+
+Implement a complete stock tracking system.
+
+Features:
+
+Stock In
+Stock Out
+Stock Adjustment
+Stock Transfer
+Stock History
+Damaged Stock
+Expired Stock
+Low Stock Alerts
+Out-of-Stock Alerts
+Opening Stock
+Closing Stock
+Stock Valuation
+Inventory Audit
+
+Automatically update stock after every confirmed purchase, sale, return, and adjustment.
+
+Maintain a complete stock movement history.
+
+Never allow accidental negative stock unless explicitly permitted by administrator settings.
+
+Module 5: Sales Management
+
+Develop a complete sales management and POS system.
+
+Features:
+
+Create New Sale
+Search Products
+Barcode Scanning
+Add Products to Cart
+Update Quantity
+Remove Products
+Apply Discounts
+Calculate Tax
+Calculate Subtotal
+Calculate Grand Total
+Select Customer
+Walk-in Customer
+Cash Payment
+Card Payment
+Mobile Payment
+Partial Payment
+Due Payment
+Generate Invoice
+Print Receipt
+Export Invoice to PDF
+Sales Return
+Sales History
+Cancel Sale with proper stock reversal
+
+Automatically deduct stock after successful sale confirmation.
+
+Module 6: Purchase Management
+
+Features:
+
+Create Purchase Orders
+Select Suppliers
+Add Purchased Products
+Purchase Quantity
+Purchase Price
+Discounts
+Taxes
+Purchase Total
+Paid Amount
+Due Amount
+Purchase Invoice
+Purchase History
+Purchase Returns
+Supplier Payment Records
+
+Automatically increase inventory after receiving and confirming purchased products.
+
+Module 7: Customer Management
+
+Features:
+
+Add Customer
+Edit Customer
+Delete Customer
+Customer Name
+Phone Number
+Email
+Address
+Customer Code
+Previous Purchase History
+Total Purchases
+Total Paid
+Outstanding Balance
+Customer Ledger
+Customer Due Payments
+Module 8: Supplier Management
+
+Features:
+
+Add Supplier
+Edit Supplier
+Delete Supplier
+Supplier Information
+Contact Information
+Purchase History
+Total Purchase Amount
+Total Paid
+Outstanding Balance
+Supplier Ledger
+Supplier Payment Tracking
+Module 9: Expense Management
+
+Features:
+
+Add Expense
+Edit Expense
+Delete Expense
+Expense Categories
+Expense Date
+Expense Amount
+Payment Method
+Expense Description
+Expense Reports
+Daily and Monthly Expenses
+Module 10: Financial Management
+
+Implement basic business financial tracking.
+
+Features:
+
+Sales Revenue
+Purchase Costs
+Operating Expenses
+Customer Receivables
+Supplier Payables
+Cash Transactions
+Payment History
+Profit Calculation
+Gross Profit
+Net Profit
+Financial Summary
+
+Use clearly defined accounting formulas.
+
+Gross Profit = Net Sales - Cost of Goods Sold
+
+Net Profit = Gross Profit - Operating Expenses
+
+Do not count unpaid invoices as received cash.
+
+Maintain separate records for sales revenue, payments, receivables, and expenses to prevent double counting.
+
+Module 11: Reports & Analytics
+
+Create comprehensive reporting functionality.
+
+Reports:
+
+Sales Report
+Purchase Report
+Product Report
+Stock Report
+Low Stock Report
+Out-of-Stock Report
+Profit and Loss Report
+Expense Report
+Customer Report
+Supplier Report
+Payment Report
+Due Collection Report
+Inventory Valuation Report
+Sales Return Report
+Purchase Return Report
+
+Add:
+
+Date Range Filters
+Search and Sorting
+Printable Reports
+PDF Export
+Excel Export
+CSV Export
+Module 12: Invoice & Receipt Management
+
+Create professional printable invoice templates.
+
+Include:
+
+Business Logo
+Business Name
+Business Address
+Phone Number
+Invoice Number
+Invoice Date
+Customer Details
+Product Details
+Quantity
+Unit Price
+Discount
+Tax
+Subtotal
+Grand Total
+Paid Amount
+Due Amount
+Payment Method
+Authorized Signature
+
+Support A4 invoices and thermal receipt formats.
+
+Module 13: User Management & Security
+
+Features:
+
+User Login
+User Logout
+Admin Account
+Manager Account
+Staff Account
+Role-Based Access Control
+Permission Management
+Password Change
+Password Hashing
+Activity Logs
+Login History
+Session Management
+
+Protect sensitive business operations.
+
+Use secure Electron configuration, context isolation, and controlled IPC communication.
+
+Module 14: Backup & Restore
+
+Features:
+
+Manual Backup
+Automatic Backup
+Database Backup
+Restore Database
+Backup History
+Backup File Management
+Export Business Data
+Import Business Data
+
+Use SQLite-safe backup methods and validate database integrity before restoring.
+
+All backups should be stored locally.
+
+Module 15: Settings
+
+Include:
+
+General Settings
+Business Name
+Business Logo
+Business Address
+Phone Number
+Email
+Currency
+Date Format
+Time Format
+Language
+Inventory Settings
+Enable/Disable Negative Stock
+Default Minimum Stock
+Stock Alert Settings
+Default Product Unit
+Sales Settings
+Default Discount
+Tax Configuration
+Invoice Prefix
+Receipt Settings
+Appearance
+Light Mode
+Dark Mode
+Sidebar Configuration
+Theme Color
+4. USER INTERFACE & UX DESIGN
+
+Design a modern professional desktop application.
+
+Design requirements:
+
+Clean and minimal interface.
+Professional admin dashboard.
+Responsive layout.
+Collapsible sidebar.
+Top navigation bar.
+Modern cards.
+Consistent spacing.
+Clear typography.
+Lucide icons.
+Interactive tables.
+Search and filtering.
+Pagination.
+Confirmation dialogs.
+Toast notifications.
+Loading indicators.
+Empty states.
+Error messages.
+Form validation.
+Light and dark themes.
+
+Use a consistent design system across every module.
+
+Sidebar Navigation
+Dashboard
+Products
+Categories
+Inventory
+Sales
+Purchases
+Customers
+Suppliers
+Expenses
+Financial Management
+Reports
+Invoices
+Users
+Backup & Restore
+Settings
+5. DATABASE ARCHITECTURE
+
+Design a normalized SQLite database.
+
+Create the following tables:
+
+users
+roles
+permissions
+role_permissions
+products
+categories
+brands
+units
+customers
+suppliers
+sales
+sale_items
+purchases
+purchase_items
+stock_movements
+stock_adjustments
+stock_transfers
+expenses
+expense_categories
+customer_payments
+supplier_payments
+sales_returns
+sales_return_items
+purchase_returns
+purchase_return_items
+invoices
+activity_logs
+application_settings
+backup_history
+
+Define:
+
+Primary Keys
+Foreign Keys
+Unique Constraints
+Indexes
+Default Values
+Created At
+Updated At
+
+Use database transactions for critical operations.
+
+Implement proper referential integrity.
+
+Never permanently delete financial transaction records without a controlled administrator process. Prefer cancellation and reversal records.
+
+6. CORE BUSINESS LOGIC
+
+Implement these programming functions:
+
+Product:
+
+addProduct()
+updateProduct()
+deleteProduct()
+getProducts()
+searchProduct()
+getProductById()
+
+Inventory:
+
+stockIn()
+stockOut()
+updateStock()
+adjustStock()
+transferStock()
+checkLowStock()
+getStockHistory()
+calculateInventoryValue()
+
+Sales:
+
+createSale()
+updateSale()
+cancelSale()
+processSaleReturn()
+calculateSaleTotal()
+generateInvoice()
+
+Purchases:
+
+createPurchase()
+receivePurchase()
+cancelPurchase()
+processPurchaseReturn()
+calculatePurchaseTotal()
+
+Customers:
+
+addCustomer()
+updateCustomer()
+getCustomerLedger()
+recordCustomerPayment()
+
+Suppliers:
+
+addSupplier()
+updateSupplier()
+getSupplierLedger()
+recordSupplierPayment()
+
+Financial:
+
+calculateRevenue()
+calculateCOGS()
+calculateGrossProfit()
+calculateNetProfit()
+getFinancialSummary()
+
+Reports:
+
+getSalesReport()
+getPurchaseReport()
+getInventoryReport()
+getProfitLossReport()
+getExpenseReport()
+
+Database:
+
+initializeDatabase()
+backupDatabase()
+restoreDatabase()
+checkDatabaseIntegrity()
+7. OFFLINE-FIRST ARCHITECTURE
+
+The application must work without internet access.
+
+Requirements:
+
+Local SQLite database.
+Local application assets.
+No cloud dependency for core features.
+No mandatory external API.
+Local PDF generation.
+Local Excel export.
+Local printing.
+Offline authentication.
+Persistent local settings.
+Reliable local data storage.
+
+Do not depend on CDN-hosted CSS, JavaScript, fonts, or icons for essential functionality.
+
+Optional future synchronization may be supported, but it must not be required for normal operation.
+
+8. DATA VALIDATION & ERROR HANDLING
+
+Implement:
+
+Required field validation.
+Numeric validation.
+Duplicate SKU prevention.
+Duplicate barcode prevention.
+Invalid price prevention.
+Invalid quantity prevention.
+Insufficient stock validation.
+Database error handling.
+Transaction rollback.
+File validation.
+Backup validation.
+User-friendly error messages.
+
+Critical financial and inventory operations must be atomic.
+
+9. SYSTEM WORKFLOW
+
+Implement the following business workflows:
+
+Sales Workflow
+
+Login → Dashboard → Sales → Select Products → Add to Cart → Select Customer → Calculate Total → Receive Payment → Confirm Sale → Update Stock → Generate Invoice.
+
+Purchase Workflow
+
+Login → Dashboard → Purchase → Select Supplier → Add Products → Confirm Purchase → Update Stock → Record Payment → Generate Purchase Invoice.
+
+Inventory Workflow
+
+Product Registration → Opening Stock → Stock In/Out → Stock Adjustment → Stock Monitoring → Low Stock Alert → Inventory Report.
+
+Financial Workflow
+
+Sales and Purchases → Payment Records → Expenses → Receivables and Payables → Profit Calculation → Financial Reports.
+
+10. TESTING & QUALITY ASSURANCE
+
+Test all major features.
+
+Testing requirements:
+
+Product CRUD testing.
+Stock calculation testing.
+Sales transaction testing.
+Purchase transaction testing.
+Payment calculation testing.
+Invoice generation testing.
+Return transaction testing.
+Profit calculation testing.
+Database backup testing.
+Database restoration testing.
+Offline functionality testing.
+User permission testing.
+Application restart and data persistence testing.
+
+Ensure no critical operation creates duplicate records or inconsistent stock.
+
+11. PROJECT STRUCTURE
+
+Use a clean, scalable folder structure.
+
+Suggested structure:
+
+inventory-manager/
+
+src/
+main/
+main.js
+database/
+services/
+ipc/
+preload/
+preload.js
+renderer/
+index.html
+assets/
+css/
+js/
+components/
+pages/
+shared/
+constants/
+validators/
+database/
+backups/
+exports/
+tests/
+package.json
+README.md
+12. DEVELOPMENT INSTRUCTIONS
+
+Follow these rules strictly:
+
+First, analyze the complete project requirements.
+Design the system architecture.
+Design the database schema and relationships.
+Create the project folder structure.
+Build the main application layout.
+Implement authentication and user permissions.
+Implement all modules one by one.
+Connect every module to the SQLite database.
+Implement all business logic.
+Implement reports and analytics.
+Implement PDF and Excel export.
+Implement backup and restore.
+Test every module.
+Fix errors and improve performance.
+Provide complete installation and execution instructions.
+
+Do not create fake buttons or non-functional UI elements.
+
+Do not use hardcoded dashboard statistics.
+
+Do not use dummy data as a substitute for database functionality.
+
+Every Add, Edit, Delete, Save, Search, Filter, Print, Export, and Backup button must perform its actual operation.
+
+Do not skip modules or replace complex functionality with placeholders.
+
+Use reusable code and maintain consistent naming conventions.
+
+If the project is too large to generate in one response, divide the development into logical phases and continue from the exact point where the previous phase ended.
+
+For each phase, provide complete files and clearly identify their file paths.
+
+Do not rewrite previously completed files unnecessarily.
+
+13. FINAL DELIVERABLES
+
+Provide:
+
+Complete source code.
+Complete database schema.
+Working desktop application.
+All functional application modules.
+Professional UI/UX.
+Sample business configuration.
+Installation instructions.
+Build and packaging instructions.
+Testing documentation.
+User manual.
+Developer documentation.
+Backup and recovery guide.
+FINAL EXPECTATION
+
+The final product must be a complete, professional-grade, offline-first Inventory & Store Management System.
+
+It should look and function like a commercial inventory management application.
+
+Prioritize:
+
+Functionality
+Accuracy
+Data integrity
+Security
+Offline reliability
+Ease of use
+Performance
+Maintainability
+Professional UI/UX
+
+Start by presenting the system architecture, database schema, project folder structure, and implementation roadmap. Then begin building the actual application step by step.
+
+Do not stop at planning or describing features. Implement the working application.
