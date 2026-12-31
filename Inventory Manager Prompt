@@ -1,0 +1,85 @@
+Act as a professional Software System Analyst, UI/UX Designer, and Software Developer.
+
+I am developing a project called " – Offline Inventory & Store Management System."
+
+Generate a complete and professionally structured project specification covering the following sections:
+
+1. Actions
+
+List all the actions users can perform in the application, including product management, stock management, sales, purchases, customers, suppliers, reports, user management, backup, and restore.
+
+2. Main Features
+
+Explain all major system features with descriptions, including:
+
+Dashboard Management
+Product Management
+Stock Management
+Sales Management
+Purchase Management
+Supplier Management
+Customer Management
+Reports & Analytics
+Offline Data Management
+User & Security Management
+3. Functions
+
+Provide a comprehensive list of system functions with their programming-style function names and descriptions.
+
+For example:
+
+addProduct()
+updateProduct()
+deleteProduct()
+getProducts()
+searchProduct()
+updateStock()
+addPurchase()
+addSale()
+generateInvoice()
+calculateProfit()
+backupDatabase()
+restoreDatabase()
+4. System Modules
+
+Break down the application into logical modules and explain the purpose of each module. Include a system architecture diagram using Mermaid.
+
+5. Advanced Features
+
+Suggest additional professional features such as:
+
+Barcode Scanner Integration
+Multi-Store Management
+Expiry Date Tracking
+Stock Transfer
+Automatic Profit Calculation
+POS Integration
+Multi-Currency Support
+Dark and Light Themes
+Receipt Printing
+Automatic Local Backup
+6. Recommended Technologies
+
+Recommend suitable technologies for building a completely offline desktop application. Include frontend, backend, database, charting, PDF generation, Excel export, barcode, and printing technologies.
+
+7. System Workflow
+
+Create a clear Mermaid flowchart explaining the complete application workflow, from user login to inventory operations, database storage, reporting, and backup.
+
+8. Expected Benefits
+
+Explain the business benefits and advantages of the system.
+
+Output Requirements:
+Use professional and clear English.
+Organize the response with numbered headings and subheadings.
+Use tables wherever appropriate.
+Explain each feature and function clearly.
+Include practical examples where useful.
+Include relevant image suggestions or visual references for major modules.
+Make the system suitable for small and medium-sized businesses.
+Ensure all core features work without an internet connection.
+Avoid unnecessary complexity and focus on practical implementation.
+Provide a complete, detailed, developer-friendly project specification.
+
+The final output should look like a professional software project documentation document.
